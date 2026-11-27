@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:172554,100:164E63&height=210&section=header&text=Code.%20Data.%20Systems.&fontSize=42&fontColor=F8FAFC&fontAlignY=37&desc=Exploring%20the%20intersection%20of%20technology%2C%20markets%20%26%20ideas&descSize=14&descAlignY=59&animation=fadeIn" width="100%" alt="Profile header" />  <h1>Hey, I'm a curious builder.</h1>
+   <h1>Hey, I'm a curious builder.</h1>
   <h3>Python · Data · Financial Technology · Applied Mathematics</h3>  <p>
     <img src="https://img.shields.io/badge/Focus-Building%20%26%20Learning-0F766E?style=for-the-badge" alt="Focus: building and learning" />
     <img src="https://img.shields.io/badge/Driven%20by-Curiosity-1D4ED8?style=for-the-badge" alt="Driven by curiosity" />
