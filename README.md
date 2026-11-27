@@ -1,4 +1,19 @@
-tical tools, data visualization, and quantitative thinking.
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:172554,100:164E63&height=210&section=header&text=Code.%20Data.%20Systems.&fontSize=42&fontColor=F8FAFC&fontAlignY=37&desc=Exploring%20the%20intersection%20of%20technology%2C%20markets%20%26%20ideas&descSize=14&descAlignY=59&animation=fadeIn" width="100%" alt="Profile header" />  <h1>Hey, I'm a curious builder.</h1>
+  <h3>Python · Data · Financial Technology · Applied Mathematics</h3>  <p>
+    <img src="https://img.shields.io/badge/Focus-Building%20%26%20Learning-0F766E?style=for-the-badge" alt="Focus: building and learning" />
+    <img src="https://img.shields.io/badge/Driven%20by-Curiosity-1D4ED8?style=for-the-badge" alt="Driven by curiosity" />
+  </p>  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1100&color=94A3B8&center=true&vCenter=true&width=700&lines=Turning+curiosity+into+working+software.;Making+data+easier+to+understand.;Exploring+AI%2C+markets%2C+and+complex+systems." alt="Rotating profile tagline" />
+</div>> whoami
+I'm interested in how complex systems work — from economies and global markets to algorithms and software. I use code to investigate questions, work with data, and turn ideas into practical tools.
+
+My interests sit at the crossroads of technology, economics, mathematics, and international affairs. I enjoy connecting these disciplines rather than treating them as separate worlds.
+> current_focus
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>01 · Data & Markets</h3>
+      Financial data, analytical tools, data visualization, and quantitative thinking.
     </td>
     <td width="33%" valign="top">
       <h3>02 · Intelligent Systems</h3>
